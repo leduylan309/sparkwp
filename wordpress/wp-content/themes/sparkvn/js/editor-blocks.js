@@ -662,6 +662,54 @@
 		preview.appendChild(img);
 	}
 
+	/**
+	 * Theme patterns are starting layouts, not locked sections.
+	 * Core treats metadata.patternName as a contentOnly section (containers
+	 * disabled, leaves contentOnly) so "+" / block appenders do nothing.
+	 * Strip patternName on Spark roots (keep metadata.name for breadcrumbs).
+	 */
+	function unlockSparkPatterns() {
+		const sel = wp.data && wp.data.select && wp.data.select('core/block-editor');
+		const dis = wp.data && wp.data.dispatch && wp.data.dispatch('core/block-editor');
+		if (!sel || !dis || typeof dis.updateBlockAttributes !== 'function') {
+			return false;
+		}
+
+		function walk(blocks, fn) {
+			(blocks || []).forEach(function (block) {
+				fn(block);
+				walk(block.innerBlocks, fn);
+			});
+		}
+
+		let changed = false;
+		(sel.getBlocks() || []).forEach(function (root) {
+			const meta = root.attributes && root.attributes.metadata;
+			const patternName = (meta && meta.patternName) || '';
+			if (patternName.indexOf('sparkvn/') !== 0) {
+				return;
+			}
+			const next = Object.assign({}, meta);
+			delete next.patternName;
+			dis.updateBlockAttributes(root.clientId, { metadata: next });
+
+			// Clear modes already applied for this session from the old patternName.
+			walk([root], function (block) {
+				const mode = sel.getBlockEditingMode(block.clientId);
+				if (!mode || mode === 'default') {
+					return;
+				}
+				try {
+					if (typeof dis.unsetBlockEditingMode === 'function') {
+						dis.unsetBlockEditingMode(block.clientId);
+					}
+				} catch (e) { /* ignore */ }
+			});
+			changed = true;
+		});
+		return changed;
+	}
+
 	if (wp.domReady) {
 		wp.domReady(function () {
 			let timer;
@@ -675,6 +723,25 @@
 			run();
 			const mo = new MutationObserver(run);
 			mo.observe(document.body, { childList: true, subtree: true });
+
+			// Few delayed passes for initial load + pattern insert (no store subscribe).
+			[400, 1200, 3000].forEach(function (ms) {
+				setTimeout(unlockSparkPatterns, ms);
+			});
+			if (wp.data && wp.data.subscribe) {
+				let lastCount = -1;
+				wp.data.subscribe(function () {
+					const sel = wp.data.select('core/block-editor');
+					if (!sel) {
+						return;
+					}
+					const count = (sel.getBlocks() || []).length;
+					if (count !== lastCount) {
+						lastCount = count;
+						setTimeout(unlockSparkPatterns, 200);
+					}
+				});
+			}
 		});
 	}
 })(window.wp);

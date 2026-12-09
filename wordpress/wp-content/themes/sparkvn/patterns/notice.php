@@ -3,7 +3,7 @@
  * Title: Notice
  * Slug: sparkvn/notice
  * Categories: sparkvn-content
- * Description: Parent callout.
+ * Description: Left-aligned long-form copy with optional image and parent callout.
  * Viewport Width: 1180
  */
 ?>
@@ -24,6 +24,10 @@
 <!-- wp:paragraph -->
 <p>This guide is our attempt to give parents the framework we wish was available when we started Spark. We are an English center ourselves, in Thao Dien, focused on international and bilingual school families. We have a clear interest in your child being a good fit for us. But we have written this honestly enough that you should be able to use it to evaluate any center, including ours, and even to walk away from us if the framework points elsewhere. We would rather you find the right English support than the closest one.</p>
 <!-- /wp:paragraph -->
+
+<!-- wp:image {"url":"assets/img/campus-writing.jpg","alt":"A student working on a writing task"} -->
+<figure class="wp-block-image"><img src="assets/img/campus-writing.jpg" alt="A student working on a writing task"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:group {"className":"notice"} -->
 <div class="wp-block-group notice">

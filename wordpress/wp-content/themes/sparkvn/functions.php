@@ -136,6 +136,7 @@ require get_template_directory() . '/inc/post-types.php';
 require get_template_directory() . '/inc/block-styles.php';
 require get_template_directory() . '/inc/patterns.php';
 require get_template_directory() . '/inc/blocks.php';
+require get_template_directory() . '/inc/polylang.php';
 require get_template_directory() . '/inc/rest-leads.php';
 require get_template_directory() . '/inc/email.php';
 require get_template_directory() . '/inc/email-template-lead.php';

@@ -168,7 +168,7 @@ sparkvn_cms_guide_step(
 	'6. Category: Spark content',
 	array(
 		'Open <strong>Spark content</strong> for teaching/guide sections:',
-		'<strong>Summary (In short)</strong>, <strong>Two lists</strong>, <strong>Feature list</strong>, <strong>FAQ</strong>, <strong>Notice</strong>, <strong>Flag list</strong>.',
+		'<strong>Summary (In short)</strong>, <strong>Two lists</strong>, <strong>Feature list</strong>, <strong>FAQ</strong>, <strong>Notice</strong> (left copy + image), <strong>Copy center</strong> (centered multi-image), <strong>Flag list</strong>.',
 		'<strong>Mapping table / CEFR / Verdict / Pillars / Scorecard</strong>.',
 		'<strong>Numbered steps / Step grid / Roadmap / Parent timeline / Chip list</strong>.',
 		'FAQ uses core <em>Details</em> blocks — apply style <strong>FAQ item</strong> if needed.',

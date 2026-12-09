@@ -72,7 +72,8 @@ Patterns là **unsynced sample** — insert rồi sửa copy/ảnh. Không phả
 | `two-lists.php` | `two-lists` | Paired lists |
 | `feat-list.php` | `feat-list` | Feature rows |
 | `faq.php` | `faq` | FAQ (`core/details`) |
-| `notice.php` | `notice` | Parent notice |
+| `notice.php` | `notice` | Parent notice (left `.copy`, sample image) |
+| `copy-center.php` | `copy-center` | Centered `.copy.center` — multi-image / editor-like |
 | `flag-list.php` | `flag-list` | Watch-out flags |
 | `table.php` | `table` | Mapping table |
 | `cefr.php` | `cefr` | CEFR levels |

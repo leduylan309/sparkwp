@@ -2935,6 +2935,10 @@ a.chip {
 .copy {
   max-width: 720px;
 }
+.copy.center {
+  margin-left: auto;
+  margin-right: auto;
+}
 .copy + h2,
 .copy + .wp-block-heading:is(h2) {
   margin-top: clamp(40px, 5vw, 64px);
@@ -2980,6 +2984,19 @@ a.chip {
   text-transform: uppercase;
   color: var(--purple);
   margin-top: 1.4rem;
+}
+.copy .wp-block-image,
+.copy figure.wp-block-image {
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+.copy .wp-block-image img,
+.copy figure.wp-block-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-lg);
 }
 .copy .strong {
   font-weight: 700;
@@ -3189,6 +3206,18 @@ a.chip {
 .notice p {
   margin-top: 0.4rem;
   color: var(--ink);
+}
+.notice .wp-block-image,
+.notice figure.wp-block-image {
+  max-width: 100%;
+  margin-top: 0.75rem;
+}
+.notice .wp-block-image img,
+.notice figure.wp-block-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r);
 }
 
 .pillars {
@@ -5209,6 +5238,14 @@ h2:has(+ .pillars),
   max-width: 720px !important;
 }
 
+.entry-content .copy.center,
+.entry-content .wp-block-group.copy.center,
+.editor-styles-wrapper .copy.center,
+.editor-styles-wrapper .wp-block-group.copy.center {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
 .entry-content .sec-head,
 .entry-content .wp-block-group.sec-head,
 .editor-styles-wrapper .sec-head,
@@ -5791,3 +5828,5 @@ body {
 .blog-toolbar {
   margin-top: 1.5rem;
 }
+
+/*# sourceMappingURL=main.css.map */

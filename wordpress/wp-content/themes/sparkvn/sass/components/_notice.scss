@@ -23,4 +23,18 @@
     margin-top: .4rem;
     color: var(--ink);
   }
+
+  .wp-block-image,
+  figure.wp-block-image {
+    max-width: 100%;
+    margin-top: .75rem;
+  }
+
+  .wp-block-image img,
+  figure.wp-block-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--r);
+  }
 }

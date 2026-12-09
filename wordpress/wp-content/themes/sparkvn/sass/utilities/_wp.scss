@@ -58,6 +58,14 @@
   max-width: 720px !important;
 }
 
+.entry-content .copy.center,
+.entry-content .wp-block-group.copy.center,
+.editor-styles-wrapper .copy.center,
+.editor-styles-wrapper .wp-block-group.copy.center {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
 .entry-content .sec-head,
 .entry-content .wp-block-group.sec-head,
 .editor-styles-wrapper .sec-head,
