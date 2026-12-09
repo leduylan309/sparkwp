@@ -1,0 +1,226 @@
+/* Spark CMS Guide — admin help UI */
+.spark-guide {
+  max-width: 1080px;
+  margin: 16px 20px 48px 0;
+  color: #2b2530;
+}
+
+.spark-guide__head {
+  margin-bottom: 18px;
+}
+
+.spark-guide__eyebrow {
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #af863a;
+}
+
+.spark-guide h1 {
+  margin: 0 0 6px;
+  color: #5d1c61;
+  font-size: 1.85rem;
+}
+
+.spark-guide__vi {
+  margin: 0.15rem 0 0;
+  color: #6a6470;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.spark-guide__nav {
+  background: #fff;
+  border: 1px solid #e9e0d1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+}
+
+.spark-guide__nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.spark-guide__nav-link {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #5d1c61;
+  background: #f3eaf4;
+  border: 1px solid #e4d2e6;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.spark-guide__nav-link:hover,
+.spark-guide__nav-link.is-active {
+  background: #5d1c61;
+  border-color: #5d1c61;
+  color: #fff;
+}
+
+.spark-guide__toc {
+  background: #fbf7f0;
+  border: 1px solid #e9e0d1;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+}
+
+.spark-guide__toc-title {
+  margin: 0 0 8px;
+  font-weight: 700;
+  color: #5d1c61;
+}
+
+.spark-guide__toc ol {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.spark-guide__toc a {
+  text-decoration: none;
+  color: #2b2530;
+}
+
+.spark-guide__toc a:hover {
+  color: #5d1c61;
+}
+
+.spark-guide__step {
+  background: #fff;
+  border: 1px solid #e9e0d1;
+  border-radius: 12px;
+  padding: 18px 20px 20px;
+  margin-bottom: 18px;
+}
+
+.spark-guide__step-head h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #5d1c61;
+}
+
+.spark-guide__actions {
+  margin: 12px 0 14px;
+  padding-left: 1.25rem;
+}
+
+.spark-guide__actions li {
+  margin: 0 0 6px;
+  line-height: 1.45;
+}
+
+.spark-guide__shot {
+  margin: 0 0 12px;
+}
+
+.spark-guide__shot-frame {
+  position: relative;
+  border: 1px solid #dbcdb4;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f5ede0;
+}
+
+.spark-guide__shot-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.spark-guide__shot-missing {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  color: #6a6470;
+  padding: 24px;
+}
+
+.spark-guide__dot {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px;
+  border-radius: 50%;
+  background: #5d1c61;
+  border: 2px solid #af863a;
+  box-shadow: 0 4px 14px rgba(43, 37, 48, 0.35);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.spark-guide__legend {
+  margin: 8px 0 0;
+  color: #6a6470;
+  font-size: 12px;
+}
+
+.spark-guide__legend ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  columns: 2;
+  gap: 18px;
+}
+
+.spark-guide__result {
+  margin: 8px 0 0;
+}
+
+.spark-guide__open {
+  margin: 0 0 16px;
+}
+
+.spark-guide__note {
+  background: #f4ecdc;
+  border-left: 4px solid #af863a;
+  padding: 10px 14px;
+  margin: 0 0 18px;
+  border-radius: 0 8px 8px 0;
+}
+
+.spark-guide__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 0 0 20px;
+}
+
+.spark-guide__card {
+  display: block;
+  background: #fff;
+  border: 1px solid #e9e0d1;
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.spark-guide__card:hover {
+  border-color: #5d1c61;
+}
+
+.spark-guide__card strong {
+  display: block;
+  color: #5d1c61;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 782px) {
+  .spark-guide__legend ol {
+    columns: 1;
+  }
+}

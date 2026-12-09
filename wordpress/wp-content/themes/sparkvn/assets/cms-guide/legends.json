@@ -1,0 +1,762 @@
+{
+  "overview-menu.png": [
+    {
+      "n": 1,
+      "label": "Spark Guide in left admin menu",
+      "top": "49.8%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Overview submenu",
+      "top": "50.1%",
+      "left": "17.0%"
+    }
+  ],
+  "pb-00-rules.png": [
+    {
+      "n": 1,
+      "label": "Spark Guide \u2192 Patterns & blocks",
+      "top": "56.4%",
+      "left": "17.0%"
+    }
+  ],
+  "posts-01-add-new.png": [
+    {
+      "n": 1,
+      "label": "Posts menu",
+      "top": "11.8%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Add New / Add Post",
+      "top": "19.1%",
+      "left": "5.6%"
+    }
+  ],
+  "posts-02-title.png": [
+    {
+      "n": 1,
+      "label": "Title field",
+      "top": "18.8%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "Editor canvas",
+      "top": "53.5%",
+      "left": "40.3%"
+    }
+  ],
+  "posts-03-body.png": [
+    {
+      "n": 1,
+      "label": "Block inserter (+)",
+      "top": "7.1%",
+      "left": "4.4%"
+    },
+    {
+      "n": 2,
+      "label": "Content canvas",
+      "top": "53.5%",
+      "left": "40.3%"
+    }
+  ],
+  "posts-04-categories.png": [
+    {
+      "n": 1,
+      "label": "Document / Post tab",
+      "top": "13.3%",
+      "left": "82.6%"
+    },
+    {
+      "n": 2,
+      "label": "Categories panel",
+      "top": "65.6%",
+      "left": "90.3%"
+    }
+  ],
+  "posts-05-featured.png": [
+    {
+      "n": 1,
+      "label": "Featured image panel",
+      "top": "24.4%",
+      "left": "90.3%"
+    }
+  ],
+  "posts-06-excerpt.png": [
+    {
+      "n": 1,
+      "label": "Excerpt panel",
+      "top": "29.4%",
+      "left": "85.2%"
+    }
+  ],
+  "posts-07-author.png": [
+    {
+      "n": 1,
+      "label": "Author panel",
+      "top": "50.6%",
+      "left": "90.3%"
+    }
+  ],
+  "posts-08-preview.png": [
+    {
+      "n": 1,
+      "label": "Preview control",
+      "top": "7.1%",
+      "left": "87.2%"
+    }
+  ],
+  "posts-09-publish.png": [
+    {
+      "n": 1,
+      "label": "Publish button",
+      "top": "7.1%",
+      "left": "94.1%"
+    },
+    {
+      "n": 2,
+      "label": "Settings / publish sidebar",
+      "top": "53.6%",
+      "left": "90.3%"
+    }
+  ],
+  "posts-10-media.png": [
+    {
+      "n": 1,
+      "label": "Media menu",
+      "top": "15.6%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Upload area",
+      "top": "30.6%",
+      "left": "55.6%"
+    }
+  ],
+  "pages-01-add-new.png": [
+    {
+      "n": 1,
+      "label": "Pages menu",
+      "top": "19.4%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Add New / Add Page",
+      "top": "26.7%",
+      "left": "5.6%"
+    }
+  ],
+  "pb-01-inserter.png": [
+    {
+      "n": 1,
+      "label": "Blue + Block Inserter",
+      "top": "7.1%",
+      "left": "4.4%"
+    },
+    {
+      "n": 2,
+      "label": "SPARK VN custom blocks list",
+      "top": "33.3%",
+      "left": "4.8%"
+    }
+  ],
+  "pb-02-patterns-tab.png": [
+    {
+      "n": 1,
+      "label": "Patterns tab",
+      "top": "13.4%",
+      "left": "7.9%"
+    },
+    {
+      "n": 2,
+      "label": "Spark category list",
+      "top": "53.1%",
+      "left": "12.2%"
+    }
+  ],
+  "pb-03-cat-pages.png": [
+    {
+      "n": 1,
+      "label": "Spark pages category",
+      "top": "53.1%",
+      "left": "12.2%"
+    },
+    {
+      "n": 2,
+      "label": "Pattern cards/previews",
+      "top": "41.5%",
+      "left": "34.1%"
+    }
+  ],
+  "pb-04-cat-layout.png": [
+    {
+      "n": 1,
+      "label": "Spark layout category",
+      "top": "48.7%",
+      "left": "12.2%"
+    },
+    {
+      "n": 2,
+      "label": "Pattern cards/previews",
+      "top": "26.2%",
+      "left": "34.1%"
+    }
+  ],
+  "pb-05-cat-cards.png": [
+    {
+      "n": 1,
+      "label": "Spark cards category",
+      "top": "30.9%",
+      "left": "12.2%"
+    },
+    {
+      "n": 2,
+      "label": "Pattern cards/previews",
+      "top": "31.2%",
+      "left": "34.1%"
+    }
+  ],
+  "pb-06-cat-content.png": [
+    {
+      "n": 1,
+      "label": "Spark content category",
+      "top": "35.3%",
+      "left": "12.2%"
+    },
+    {
+      "n": 2,
+      "label": "Pattern cards/previews",
+      "top": "41.5%",
+      "left": "34.1%"
+    }
+  ],
+  "pb-07-cat-cta.png": [
+    {
+      "n": 1,
+      "label": "Spark CTAs category",
+      "top": "39.8%",
+      "left": "12.2%"
+    },
+    {
+      "n": 2,
+      "label": "Pattern cards/previews",
+      "top": "24.6%",
+      "left": "34.1%"
+    }
+  ],
+  "pb-08-cat-forms.png": [
+    {
+      "n": 1,
+      "label": "Spark forms category",
+      "top": "44.2%",
+      "left": "12.2%"
+    },
+    {
+      "n": 2,
+      "label": "Pattern cards/previews",
+      "top": "34.5%",
+      "left": "34.1%"
+    }
+  ],
+  "pb-09-sample-split.png": [
+    {
+      "n": 1,
+      "label": "Inserted Split text column",
+      "top": "33.7%",
+      "left": "30.0%"
+    },
+    {
+      "n": 2,
+      "label": "Image side (Replace later)",
+      "top": "46.2%",
+      "left": "70.0%"
+    }
+  ],
+  "pb-10-sample-faq.png": [
+    {
+      "n": 1,
+      "label": "FAQ details list",
+      "top": "41.6%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "Block sidebar / styles",
+      "top": "53.6%",
+      "left": "90.3%"
+    }
+  ],
+  "pb-11-sample-cta.png": [
+    {
+      "n": 1,
+      "label": "Purple CTA band",
+      "top": "35.0%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "CTA button to edit/link",
+      "top": "44.7%",
+      "left": "40.3%"
+    }
+  ],
+  "pb-12-edit-copy.png": [
+    {
+      "n": 1,
+      "label": "Selected heading/paragraph",
+      "top": "22.6%",
+      "left": "52.1%"
+    },
+    {
+      "n": 2,
+      "label": "List View",
+      "top": "18.3%",
+      "left": "12.2%"
+    }
+  ],
+  "pb-13-replace-image.png": [
+    {
+      "n": 1,
+      "label": "Selected image",
+      "top": "43.2%",
+      "left": "59.8%"
+    },
+    {
+      "n": 2,
+      "label": "Replace on block toolbar",
+      "top": "7.1%",
+      "left": "43.1%"
+    }
+  ],
+  "pb-14-block-styles.png": [
+    {
+      "n": 1,
+      "label": "Selected columns/group",
+      "top": "54.7%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "Styles / settings sidebar",
+      "top": "53.6%",
+      "left": "90.3%"
+    }
+  ],
+  "pb-15-block-hero.png": [
+    {
+      "n": 1,
+      "label": "Hero on canvas",
+      "top": "30.7%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "Hero settings sidebar",
+      "top": "53.6%",
+      "left": "90.3%"
+    }
+  ],
+  "pb-16-block-form.png": [
+    {
+      "n": 1,
+      "label": "Form on canvas",
+      "top": "15.3%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "Form settings sidebar",
+      "top": "53.6%",
+      "left": "90.3%"
+    }
+  ],
+  "pb-18-block-card.png": [
+    {
+      "n": 1,
+      "label": "Card on canvas",
+      "top": "15.5%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "Card settings sidebar",
+      "top": "53.6%",
+      "left": "90.3%"
+    }
+  ],
+  "pb-19-block-query.png": [
+    {
+      "n": 1,
+      "label": "Query programs on canvas",
+      "top": "21.3%",
+      "left": "57.0%"
+    },
+    {
+      "n": 2,
+      "label": "Query settings",
+      "top": "53.6%",
+      "left": "90.3%"
+    }
+  ],
+  "pb-17-block-tabs.png": [
+    {
+      "n": 1,
+      "label": "Tab bar",
+      "top": "56.6%",
+      "left": "40.3%"
+    },
+    {
+      "n": 2,
+      "label": "Active panel content",
+      "top": "61.1%",
+      "left": "40.3%"
+    }
+  ],
+  "pb-20-compose.png": [
+    {
+      "n": 1,
+      "label": "List View sections",
+      "top": "18.3%",
+      "left": "12.2%"
+    },
+    {
+      "n": 2,
+      "label": "Composed page canvas",
+      "top": "64.3%",
+      "left": "52.4%"
+    }
+  ],
+  "programs-01-add.png": [
+    {
+      "n": 1,
+      "label": "Programs menu",
+      "top": "27.0%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Add New",
+      "top": "14.7%",
+      "left": "22.7%"
+    }
+  ],
+  "programs-02-starter.png": [
+    {
+      "n": 1,
+      "label": "Hero / summary area",
+      "top": "41.6%",
+      "left": "52.4%"
+    },
+    {
+      "n": 2,
+      "label": "List View of blocks",
+      "top": "18.3%",
+      "left": "12.2%"
+    }
+  ],
+  "programs-03-tabs.png": [
+    {
+      "n": 1,
+      "label": "Tabs block / tab bar",
+      "top": "53.5%",
+      "left": "52.4%"
+    }
+  ],
+  "programs-04-publish.png": [
+    {
+      "n": 1,
+      "label": "Publish",
+      "top": "7.1%",
+      "left": "94.1%"
+    }
+  ],
+  "prizes-01-edit.png": [
+    {
+      "n": 1,
+      "label": "Prizes menu",
+      "top": "30.8%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Prize list / Add",
+      "top": "14.7%",
+      "left": "20.2%"
+    }
+  ],
+  "prizes-02-groups.png": [
+    {
+      "n": 1,
+      "label": "Prize groups panel",
+      "top": "66.9%",
+      "left": "88.9%"
+    }
+  ],
+  "prizes-03-store.png": [
+    {
+      "n": 1,
+      "label": "Store front-end cards",
+      "top": "51.8%",
+      "left": "21.2%"
+    }
+  ],
+  "resources-01-add.png": [
+    {
+      "n": 1,
+      "label": "Resources menu",
+      "top": "34.6%",
+      "left": "5.6%"
+    }
+  ],
+  "resources-02-fields.png": [
+    {
+      "n": 1,
+      "label": "Title / excerpt / featured",
+      "top": "20.2%",
+      "left": "45.2%"
+    }
+  ],
+  "resources-03-library.png": [
+    {
+      "n": 1,
+      "label": "Library cards / form area",
+      "top": "51.7%",
+      "left": "50.0%"
+    }
+  ],
+  "leads-01-list.png": [
+    {
+      "n": 1,
+      "label": "Leads menu",
+      "top": "38.4%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Lead rows",
+      "top": "33.3%",
+      "left": "20.6%"
+    }
+  ],
+  "leads-02-detail.png": [
+    {
+      "n": 1,
+      "label": "Lead title",
+      "top": "20.2%",
+      "left": "45.2%"
+    },
+    {
+      "n": 2,
+      "label": "Custom fields / meta",
+      "top": "88.1%",
+      "left": "45.2%"
+    }
+  ],
+  "leads-03-mail-status.png": [
+    {
+      "n": 1,
+      "label": "spark_mail_status meta",
+      "top": "51.8%",
+      "left": "25.7%"
+    }
+  ],
+  "email-01-settings.png": [
+    {
+      "n": 1,
+      "label": "Settings \u2192 Spark Email",
+      "top": "97.4%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Settings form",
+      "top": "61.3%",
+      "left": "55.6%"
+    }
+  ],
+  "email-02-toggle.png": [
+    {
+      "n": 1,
+      "label": "Send emails checkbox",
+      "top": "10.2%",
+      "left": "41.0%"
+    }
+  ],
+  "email-03-smtp.png": [
+    {
+      "n": 1,
+      "label": "SMTP fields",
+      "top": "5.3%",
+      "left": "40.1%"
+    },
+    {
+      "n": 2,
+      "label": "From / To / CC",
+      "top": "68.3%",
+      "left": "40.1%"
+    }
+  ],
+  "email-04-test.png": [
+    {
+      "n": 1,
+      "label": "Send test email button",
+      "top": "90.6%",
+      "left": "17.1%"
+    }
+  ],
+  "email-05-flow.png": [
+    {
+      "n": 1,
+      "label": "Lead with mail status",
+      "top": "64.7%",
+      "left": "55.6%"
+    }
+  ],
+  "menus-01-open.png": [
+    {
+      "n": 1,
+      "label": "Appearance \u2192 Menus",
+      "top": "63.9%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Edit Menus screen",
+      "top": "14.4%",
+      "left": "15.0%"
+    }
+  ],
+  "menus-02-structure.png": [
+    {
+      "n": 1,
+      "label": "Menu item list (drag to reorder)",
+      "top": "51.8%",
+      "left": "66.0%"
+    },
+    {
+      "n": 2,
+      "label": "Expand item \u2192 Navigation Label",
+      "top": "67.2%",
+      "left": "48.6%"
+    }
+  ],
+  "menus-03-add.png": [
+    {
+      "n": 1,
+      "label": "Pages / Custom Links panels",
+      "top": "51.8%",
+      "left": "22.4%"
+    },
+    {
+      "n": 2,
+      "label": "Add to Menu",
+      "top": "45.0%",
+      "left": "20.3%"
+    }
+  ],
+  "menus-04-locations.png": [
+    {
+      "n": 1,
+      "label": "Manage Locations tab / Primary row",
+      "top": "19.8%",
+      "left": "25.4%"
+    },
+    {
+      "n": 2,
+      "label": "Primary display location",
+      "top": "34.2%",
+      "left": "38.5%"
+    }
+  ],
+  "menus-05-save.png": [
+    {
+      "n": 1,
+      "label": "Save Menu button",
+      "top": "96.7%",
+      "left": "37.8%"
+    }
+  ],
+  "lang-01-plugin.png": [
+    {
+      "n": 1,
+      "label": "Plugins \u2192 Polylang",
+      "top": "51.0%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Activate / active status",
+      "top": "52.2%",
+      "left": "22.3%"
+    }
+  ],
+  "lang-02-wizard.png": [
+    {
+      "n": 1,
+      "label": "Add / select languages",
+      "top": "52.9%",
+      "left": "43.4%"
+    },
+    {
+      "n": 2,
+      "label": "Continue / next step",
+      "top": "72.0%",
+      "left": "50.0%"
+    }
+  ],
+  "lang-03-list.png": [
+    {
+      "n": 1,
+      "label": "Languages admin menu",
+      "top": "73.3%",
+      "left": "5.6%"
+    },
+    {
+      "n": 2,
+      "label": "Languages table",
+      "top": "55.7%",
+      "left": "70.9%"
+    }
+  ],
+  "lang-04-translate.png": [
+    {
+      "n": 1,
+      "label": "Languages metabox / flags",
+      "top": "37.2%",
+      "left": "76.9%"
+    },
+    {
+      "n": 2,
+      "label": "Add translation (+)",
+      "top": "38.0%",
+      "left": "78.0%"
+    }
+  ],
+  "lang-05-menus.png": [
+    {
+      "n": 1,
+      "label": "Menu language / translations",
+      "top": "39.6%",
+      "left": "18.1%"
+    },
+    {
+      "n": 2,
+      "label": "Primary location for this language",
+      "top": "73.0%",
+      "left": "51.8%"
+    }
+  ],
+  "lang-06-switcher.png": [
+    {
+      "n": 1,
+      "label": "Language switcher settings / menu item",
+      "top": "36.6%",
+      "left": "25.9%"
+    }
+  ]
+}

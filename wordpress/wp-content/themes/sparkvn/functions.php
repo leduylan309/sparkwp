@@ -140,6 +140,7 @@ require get_template_directory() . '/inc/rest-leads.php';
 require get_template_directory() . '/inc/email.php';
 require get_template_directory() . '/inc/email-template-lead.php';
 require get_template_directory() . '/inc/email-settings.php';
+require get_template_directory() . '/inc/cms-guide.php';
 require get_template_directory() . '/inc/seo.php';
 
 if ( defined( 'WP_CLI' ) && WP_CLI ) {

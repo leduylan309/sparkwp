@@ -58,6 +58,10 @@ Do not use Underscores Sass. Do not add descendant color rules on `.bg-purple`.
 
 Do not create a custom block per SCSS file. Do not sync CTA/Related (copy differs). Optional `sparkvn/section` wrapper only if Group breaks layout in QA.
 
+**Global WP rule (every project):** personal skill `wordpress-pattern-first`.  
+**This repo inventory:** [`PATTERN-SYSTEM/`](../PATTERN-SYSTEM/README.md).  
+**In-admin Editor/Admin help:** WP Admin → **Spark Guide** (`inc/cms-guide.php`, EN primary + VI secondary, annotated screenshots).
+
 ## Editor rules
 
 - Inserter categories: `sparkvn-pages`, `sparkvn-layout`, `sparkvn-cards`, `sparkvn-content`, `sparkvn-cta`, `sparkvn-connect`. Blocks: `sparkvn`.
